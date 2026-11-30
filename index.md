@@ -2,7 +2,7 @@
 layout: homepage
 ---
 
-## About
+## About - Page in progress
 
 A space for personal projects, technical experiments and explorations across cybersecurity, infrastructure and Unified Communications.
 
